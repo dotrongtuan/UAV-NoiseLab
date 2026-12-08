@@ -1,0 +1,1 @@
+{"name":"uav-noiselab","version":"1.0.0","private":true,"type":"module","description":"Offline-first UAV ego-noise research prototype","scripts":{"start":"node scripts/serve.mjs","test":"node --test tests/dsp.test.mjs","build":"node scripts/build.mjs"},"engines":{"node":">=22"}}

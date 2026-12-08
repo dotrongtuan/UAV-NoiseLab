@@ -1,0 +1,72 @@
+{
+  "config": {
+    "fs": 44100,
+    "duration": 1,
+    "seed": 42,
+    "mode": "rpm",
+    "rotors": 4,
+    "blades": 2,
+    "harmonics": 11,
+    "spread": 0,
+    "rpm": [
+      [
+        0,
+        2200
+      ],
+      [
+        0.2,
+        6000
+      ],
+      [
+        0.55,
+        6000
+      ],
+      [
+        0.8,
+        7800
+      ],
+      [
+        1,
+        4200
+      ]
+    ],
+    "curve": "piecewise",
+    "f0": 200,
+    "slope": 300,
+    "custom": [],
+    "amplitude": "equal",
+    "noise": "pink",
+    "psd": [
+      [
+        0,
+        1
+      ],
+      [
+        500,
+        1
+      ],
+      [
+        2000,
+        0.35
+      ],
+      [
+        8000,
+        0.06
+      ],
+      [
+        22050,
+        0.01
+      ]
+    ],
+    "backgroundMethod": "fft",
+    "variation": 0,
+    "tonalRatio": 0.65,
+    "noiseRms": 0.12,
+    "snr": -10,
+    "target": "synthetic",
+    "window": "hann",
+    "fftSize": 1024,
+    "overlap": 0.75,
+    "bandwidth": 60
+  }
+}

@@ -1,0 +1,1 @@
+import {access} from 'node:fs/promises';for(let f of ['index.html','style.css','app.mjs','dsp.mjs','charts.mjs','manifest.webmanifest','sw.js','icon-192.png','icon-512.png'])await access(new URL('../www/'+f,import.meta.url));console.log('Web ready: www/ (no compilation required).');
