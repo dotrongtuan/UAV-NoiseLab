@@ -11,6 +11,11 @@ with TemporaryDirectory() as td, sync_playwright() as p:
     page=context.new_page(); errors=[]; page.on('pageerror',lambda e:errors.append(str(e)))
     page.goto(URL); page.wait_for_function("document.querySelector('#duration').value === '5'")
     if os.getenv('NOISELAB_SCREENSHOTS'): page.screenshot(path=str(ROOT/'docs'/'setup.png'),full_page=True)
+    assert page.locator('#overlap').input_value() == '0.75'
+    for overlap in ['0.25','0.5','0.875','0.75']:
+        page.select_option('#overlap',overlap); assert page.locator('#overlap').input_value()==overlap
+    page.click('#reset'); assert page.locator('#overlap').input_value()=='0.75'
+    page.select_option('#preset','mission'); assert page.locator('#overlap').input_value()=='0.75'
     page.fill('#duration','1'); page.click('#run'); page.wait_for_function("document.querySelector('#status').textContent.includes('Mô phỏng hoàn tất')")
     assert page.locator('#simKpis').inner_text().find('-10.00')>=0
     if os.getenv('NOISELAB_SCREENSHOTS'): page.screenshot(path=str(ROOT/'docs'/'analysis.png'),full_page=True)
