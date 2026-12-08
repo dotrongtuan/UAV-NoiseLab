@@ -1,0 +1,80 @@
+
+> uav-noiselab@1.0.0 test
+> node --test tests/dsp.test.mjs
+
+TAP version 13
+# Subtest: FFT inverse roundtrip
+ok 1 - FFT inverse roundtrip
+  ---
+  duration_ms: 3.408188
+  type: 'test'
+  ...
+# Subtest: STFT/ISTFT reconstruct all samples including endpoints
+ok 2 - STFT/ISTFT reconstruct all samples including endpoints
+  ---
+  duration_ms: 19.612915
+  type: 'test'
+  ...
+# Subtest: seed deterministic, noise composition, RMS and exact target SNR
+ok 3 - seed deterministic, noise composition, RMS and exact target SNR
+  ---
+  duration_ms: 49.330716
+  type: 'test'
+  ...
+# Subtest: piecewise phase integration continuous / custom frequency
+ok 4 - piecewise phase integration continuous / custom frequency
+  ---
+  duration_ms: 7.623384
+  type: 'test'
+  ...
+# Subtest: alias guard and invalid seed
+ok 5 - alias guard and invalid seed
+  ---
+  duration_ms: 0.480504
+  type: 'test'
+  ...
+# Subtest: pink PSD low band higher than high band; Welch integrates power
+ok 6 - pink PSD low band higher than high band; Welch integrates power
+  ---
+  duration_ms: 33.082659
+  type: 'test'
+  ...
+# Subtest: Cholesky small positive covariance sample and repeatable
+ok 7 - Cholesky small positive covariance sample and repeatable
+  ---
+  duration_ms: 5.054626
+  type: 'test'
+  ...
+# Subtest: all denoisers finite, baseline unchanged, oracle notch removes tone
+ok 8 - all denoisers finite, baseline unchanged, oracle notch removes tone
+  ---
+  duration_ms: 126.426623
+  type: 'test'
+  ...
+# Subtest: no-target metrics unavailable
+ok 9 - no-target metrics unavailable
+  ---
+  duration_ms: 12.120904
+  type: 'test'
+  ...
+# Subtest: WAV header and ZIP signature
+ok 10 - WAV header and ZIP signature
+  ---
+  duration_ms: 1.307721
+  type: 'test'
+  ...
+# Subtest: PSD calibration, comparison identity and resampling
+ok 11 - PSD calibration, comparison identity and resampling
+  ---
+  duration_ms: 55.622572
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 381.425045
